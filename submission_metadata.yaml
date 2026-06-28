@@ -1,0 +1,44 @@
+team_name: "YOUR_TEAM_NAME"
+
+primary_contact:
+  name: "DUDDUKURI SUSMITHA"
+  email: "duddukurisusmitha20@gmail.com"
+  phone: "+91XXXXXXXXXX"
+
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+
+sandbox_link: "https://share.streamlit.io/YOUR_APP"
+
+reproduce_command: "python src/search_hybrid.py"
+
+compute:
+  platform: "Windows Laptop"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 5
+
+ai_tools_used:
+  - "ChatGPT"
+
+ai_usage_summary: |
+  ChatGPT was used for debugging, code improvements,
+  documentation, and project organization.
+  All ranking logic and implementation were developed and tested locally.
+
+methodology_summary: |
+  The system uses hybrid retrieval by combining BM25 lexical search,
+  BGE semantic embeddings, Cross Encoder reranking, behavioral signals,
+  experience matching, and preferred location scoring to generate the
+  final candidate ranking.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: false
+  reproduction_tested: true

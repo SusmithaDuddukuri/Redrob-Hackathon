@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0039754,1,0.90389,Excellent semantic match with job description; High keyword relevance; Contextually relevant profile; 16.2 years of experience
+CAND_0088025,2,0.870484,Strong semantic similarity; High keyword relevance; Contextually relevant profile; 8.6 years of experience
+CAND_0002025,3,0.855214,Excellent semantic match with job description; Contextually relevant profile; 5.9 years of experience; 20 listed technical skills
+CAND_0071974,4,0.851194,Excellent semantic match with job description; High keyword relevance; Contextually relevant profile; 7.8 years of experience
+CAND_0046525,5,0.836841,Excellent semantic match with job description; Contextually relevant profile; 6.1 years of experience; 17 listed technical skills
+CAND_0018499,6,0.835411,Strong semantic similarity; Contextually relevant profile; 7.2 years of experience; 17 listed technical skills
+CAND_0046064,7,0.815979,Strong semantic similarity; High keyword relevance; 8.9 years of experience; 16 listed technical skills
+CAND_0094759,8,0.811818,Excellent semantic match with job description; Contextually relevant profile; 8.6 years of experience; 16 listed technical skills
+CAND_0093547,9,0.809372,Excellent semantic match with job description; High keyword relevance; Contextually relevant profile; 21 listed technical skills
+CAND_0068351,10,0.801344,Strong semantic similarity; High keyword relevance; 6.4 years of experience; 19 listed technical skills
+CAND_0081846,11,0.79427,Excellent semantic match with job description; Contextually relevant profile; 6.7 years of experience; 18 listed technical skills
+CAND_0077337,12,0.793658,Strong semantic similarity; Contextually relevant profile; 7.0 years of experience; 20 listed technical skills
+CAND_0011687,13,0.789879,Strong semantic similarity; High keyword relevance; 7.8 years of experience; 13 listed technical skills
+CAND_0006567,14,0.770094,Strong semantic similarity; 7.9 years of experience; 20 listed technical skills; Strong recruiter engagement
+CAND_0061257,15,0.758112,Strong semantic similarity; High keyword relevance; 8.0 years of experience; 16 listed technical skills
+CAND_0033861,16,0.756057,Excellent semantic match with job description; Contextually relevant profile; 8.0 years of experience; 23 listed technical skills
+CAND_0008425,17,0.753973,Strong semantic similarity; High keyword relevance; 7.8 years of experience; 17 listed technical skills
+CAND_0037980,18,0.752153,Strong semantic similarity; High keyword relevance; 9.0 years of experience; 21 listed technical skills
+CAND_0005538,19,0.739026,Strong semantic similarity; 5.9 years of experience; 19 listed technical skills; Strong recruiter engagement
+CAND_0092278,20,0.734062,Excellent semantic match with job description; Contextually relevant profile; 6.8 years of experience; 17 listed technical skills
+CAND_0007411,21,0.716907,Strong semantic similarity; High keyword relevance; 8.0 years of experience; 14 listed technical skills
+CAND_0080766,22,0.710515,Strong semantic similarity; High keyword relevance; 8.8 years of experience; 21 listed technical skills
+CAND_0055905,23,0.697673,Strong semantic similarity; 8.1 years of experience; 13 listed technical skills; Strong recruiter engagement
+CAND_0041611,24,0.696545,Strong semantic similarity; Contextually relevant profile; 6.4 years of experience; 18 listed technical skills
+CAND_0005260,25,0.678177,"5.2 years of experience; 18 listed technical skills; Strong recruiter engagement; Located in Chennai, Tamil Nadu"
+CAND_0010257,26,0.67149,"6.5 years of experience; 15 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0042029,27,0.665003,Strong semantic similarity; 6.5 years of experience; 18 listed technical skills; Strong recruiter engagement
+CAND_0093193,28,0.661257,Strong semantic similarity; 7.9 years of experience; 19 listed technical skills; Strong recruiter engagement
+CAND_0099806,29,0.656484,"Strong semantic similarity; 18 listed technical skills; Strong recruiter engagement; Located in Bhubaneswar, Odisha"
+CAND_0055992,30,0.655707,Strong semantic similarity; 16.9 years of experience; 16 listed technical skills; Strong recruiter engagement
+CAND_0098846,31,0.650904,Strong semantic similarity; 7.6 years of experience; 18 listed technical skills; Strong recruiter engagement
+CAND_0050454,32,0.64228,Strong semantic similarity; 6.8 years of experience; 15 listed technical skills; Strong recruiter engagement
+CAND_0081852,33,0.641675,"5.9 years of experience; 14 listed technical skills; Strong recruiter engagement; Located in Delhi, Delhi"
+CAND_0086022,34,0.639059,"5.3 years of experience; 19 listed technical skills; Strong recruiter engagement; Located in Kolkata, West Bengal"
+CAND_0005649,35,0.637079,Strong semantic similarity; 7.4 years of experience; 17 listed technical skills; Strong recruiter engagement
+CAND_0079387,36,0.636052,Strong semantic similarity; 6.9 years of experience; 20 listed technical skills; Strong recruiter engagement
+CAND_0044222,37,0.626184,Strong semantic similarity; 7.7 years of experience; 19 listed technical skills; Strong recruiter engagement
+CAND_0052328,38,0.624273,Strong semantic similarity; 6.5 years of experience; 16 listed technical skills; Strong recruiter engagement
+CAND_0044883,39,0.623353,Strong semantic similarity; 6.3 years of experience; 15 listed technical skills; Strong recruiter engagement
+CAND_0006418,40,0.621811,"5.7 years of experience; 16 listed technical skills; Strong recruiter engagement; Located in Gurgaon, Haryana"
+CAND_0011432,41,0.621274,Strong semantic similarity; 7.6 years of experience; 15 listed technical skills; Strong recruiter engagement
+CAND_0064904,42,0.617607,"16 listed technical skills; Strong recruiter engagement; Located in Hyderabad, Telangana"
+CAND_0052682,43,0.616967,"6.6 years of experience; 15 listed technical skills; Strong recruiter engagement; Located in Vizag, Andhra Pradesh"
+CAND_0065195,44,0.614369,Strong semantic similarity; 5.1 years of experience; 13 listed technical skills; Strong recruiter engagement
+CAND_0062247,45,0.614126,"7.3 years of experience; 17 listed technical skills; Strong recruiter engagement; Located in Kochi, Kerala"
+CAND_0064270,46,0.61201,"Strong semantic similarity; 18 listed technical skills; Strong recruiter engagement; Located in Pune, Maharashtra"
+CAND_0028793,47,0.610843,"7.2 years of experience; 15 listed technical skills; Strong recruiter engagement; Located in Trivandrum, Kerala"
+CAND_0068811,48,0.609196,Strong semantic similarity; 8.0 years of experience; 19 listed technical skills; Strong recruiter engagement
+CAND_0098952,49,0.608044,Strong semantic similarity; 5.5 years of experience; 17 listed technical skills; Strong recruiter engagement
+CAND_0093912,50,0.607928,"5.3 years of experience; 13 listed technical skills; Strong recruiter engagement; Located in Chandigarh, Chandigarh"
+CAND_0051615,51,0.604555,"Strong semantic similarity; 15 listed technical skills; Strong recruiter engagement; Located in Coimbatore, Tamil Nadu"
+CAND_0061339,52,0.604453,"14 listed technical skills; Strong recruiter engagement; Located in Chandigarh, Chandigarh"
+CAND_0051004,53,0.603419,"Strong semantic similarity; 20 listed technical skills; Strong recruiter engagement; Located in Delhi, Delhi"
+CAND_0064326,54,0.602269,"7.6 years of experience; 14 listed technical skills; Strong recruiter engagement; Located in Gurgaon, Haryana"
+CAND_0029367,55,0.599488,Strong semantic similarity; 5.7 years of experience; 17 listed technical skills; Strong recruiter engagement
+CAND_0091534,56,0.598348,Strong semantic similarity; 16.6 years of experience; 10 listed technical skills; Strong recruiter engagement
+CAND_0037944,57,0.597229,"Strong semantic similarity; 18 listed technical skills; Strong recruiter engagement; Located in Jaipur, Rajasthan"
+CAND_0053591,58,0.596547,5.3 years of experience; 14 listed technical skills; Strong recruiter engagement; Located in Toronto
+CAND_0084819,59,0.59641,"Strong semantic similarity; 17 listed technical skills; Strong recruiter engagement; Located in Indore, Madhya Pradesh"
+CAND_0007460,60,0.596369,"Strong semantic similarity; 18 listed technical skills; Strong recruiter engagement; Located in Pune, Maharashtra"
+CAND_0024620,61,0.593226,5.9 years of experience; 16 listed technical skills; Strong recruiter engagement; Located in New York
+CAND_0058688,62,0.591743,6.7 years of experience; 17 listed technical skills; Strong recruiter engagement; Located in Berlin
+CAND_0041669,63,0.591266,"8.0 years of experience; 20 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0096142,64,0.59121,"5.0 years of experience; 15 listed technical skills; Strong recruiter engagement; Located in Hyderabad, Telangana"
+CAND_0079064,65,0.590488,"5.2 years of experience; 14 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0001930,66,0.590066,Strong semantic similarity; 6.9 years of experience; 15 listed technical skills; Strong recruiter engagement
+CAND_0060072,67,0.588795,"5.7 years of experience; 20 listed technical skills; Strong recruiter engagement; Located in Indore, Madhya Pradesh"
+CAND_0015578,68,0.588599,"5.4 years of experience; 18 listed technical skills; Strong recruiter engagement; Located in Delhi, Delhi"
+CAND_0030468,69,0.587521,"5.4 years of experience; 14 listed technical skills; Strong recruiter engagement; Located in Indore, Madhya Pradesh"
+CAND_0009837,70,0.586134,"Strong semantic similarity; 16 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0030827,71,0.584109,5.4 years of experience; 16 listed technical skills; Strong recruiter engagement; Located in Singapore
+CAND_0008239,72,0.584082,"Strong semantic similarity; 18 listed technical skills; Strong recruiter engagement; Located in Jaipur, Rajasthan"
+CAND_0042506,73,0.583804,"Strong semantic similarity; 19 listed technical skills; Strong recruiter engagement; Located in Mumbai, Maharashtra"
+CAND_0095528,74,0.5829,"5.3 years of experience; 15 listed technical skills; Strong recruiter engagement; Located in Indore, Madhya Pradesh"
+CAND_0019480,75,0.581062,"14 listed technical skills; Strong recruiter engagement; Located in Chennai, Tamil Nadu"
+CAND_0004402,76,0.580131,Strong semantic similarity; 6.0 years of experience; 16 listed technical skills; Strong recruiter engagement
+CAND_0058575,77,0.579131,Strong semantic similarity; 5.8 years of experience; 12 listed technical skills; Strong recruiter engagement
+CAND_0030031,78,0.576501,"5.7 years of experience; 16 listed technical skills; Strong recruiter engagement; Located in Trivandrum, Kerala"
+CAND_0000031,79,0.576441,"6.0 years of experience; 17 listed technical skills; Strong recruiter engagement; Located in Hyderabad, Telangana"
+CAND_0020877,80,0.575257,"5.1 years of experience; 18 listed technical skills; Strong recruiter engagement; Located in Gurgaon, Haryana"
+CAND_0006557,81,0.574585,"7.9 years of experience; 18 listed technical skills; Strong recruiter engagement; Located in Jaipur, Rajasthan"
+CAND_0067866,82,0.573649,Strong semantic similarity; 6.4 years of experience; 13 listed technical skills; Strong recruiter engagement
+CAND_0070525,83,0.573143,"5.4 years of experience; 12 listed technical skills; Strong recruiter engagement; Located in Hyderabad, Telangana"
+CAND_0020350,84,0.573029,Strong semantic similarity; 5.8 years of experience; 15 listed technical skills; Strong recruiter engagement
+CAND_0083879,85,0.571392,"7.1 years of experience; 10 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0078002,86,0.57046,"6.3 years of experience; 16 listed technical skills; Strong recruiter engagement; Located in Coimbatore, Tamil Nadu"
+CAND_0016163,87,0.569929,"6.7 years of experience; 17 listed technical skills; Strong recruiter engagement; Located in Gurgaon, Haryana"
+CAND_0043676,88,0.569428,Strong semantic similarity; 6.1 years of experience; 16 listed technical skills; Strong recruiter engagement
+CAND_0018722,89,0.568067,6.6 years of experience; 14 listed technical skills; Strong recruiter engagement; Located in Toronto
+CAND_0066376,90,0.567606,Strong semantic similarity; 5.7 years of experience; 17 listed technical skills; Strong recruiter engagement
+CAND_0076831,91,0.567331,"Strong semantic similarity; 16 listed technical skills; Strong recruiter engagement; Located in Delhi, Delhi"
+CAND_0041610,92,0.567327,"6.7 years of experience; 17 listed technical skills; Strong recruiter engagement; Located in Indore, Madhya Pradesh"
+CAND_0027801,93,0.565539,"7.4 years of experience; 15 listed technical skills; Strong recruiter engagement; Located in Hyderabad, Telangana"
+CAND_0060054,94,0.565494,"6.4 years of experience; 10 listed technical skills; Strong recruiter engagement; Located in Jaipur, Rajasthan"
+CAND_0037000,95,0.564142,"17 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0008517,96,0.563446,Strong semantic similarity; 5.6 years of experience; 13 listed technical skills; Strong recruiter engagement
+CAND_0007009,97,0.563211,"7.9 years of experience; 18 listed technical skills; Strong recruiter engagement; Located in Noida, Uttar Pradesh"
+CAND_0087630,98,0.563123,Strong semantic similarity; 7.2 years of experience; 18 listed technical skills; Strong recruiter engagement
+CAND_0027691,99,0.563106,"6.5 years of experience; 17 listed technical skills; Strong recruiter engagement; Located in Pune, Maharashtra"
+CAND_0054123,100,0.561166,"15 listed technical skills; Strong recruiter engagement; Located in Gurgaon, Haryana"
